@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CZSO-experiment: Collatz-Zeta Spectral Operator on Quantum Hardware"
+version: 1.0.0
+date-released: 2026-03-17
+license: Apache-2.0
+repository-code: "https://github.com/quantumblackswan/CZSO-experiment"
+authors:
+  - family-names: Miller
+    given-names: Kevin Henry
+    email: Kevin@qbondnetwork.com
+    affiliation: "Q-Bond Network DeSci DAO, LLC"
+    orcid: ""
+keywords:
+  - Riemann zeta zeros
+  - Collatz conjecture
+  - quantum chaos
+  - GUE statistics
+  - Montgomery-Odlyzko correspondence
+  - superconducting qubits
+  - Qiskit
+abstract: >-
+  First experimental observation of quantum correlation between Collatz
+  stopping-time sequences and the spacing distribution of nontrivial Riemann
+  zeta zeros, measured on IBM superconducting quantum processors (IBM Torino
+  133-qubit and IBM Fez 156-qubit). Using a 9-qubit triangle-topology circuit,
+  we measure Pearson correlation r = 0.9888 +/- 0.0034, GUE agreement of
+  62 +/- 3%, and tripartite mutual information I_3 = 3.56 +/- 0.12 bits.

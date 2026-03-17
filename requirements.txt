@@ -1,0 +1,7 @@
+qiskit>=1.0
+qiskit-aer>=0.13
+qiskit-ibm-runtime>=0.20
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+mpmath>=1.3
